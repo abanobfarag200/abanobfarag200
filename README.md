@@ -1,16 +1,25 @@
-## Hi there 👋
+## Abanoub Farag
 
-<!--
-**abanobfarag200/abanobfarag200** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Front End Developer Supervisor | n8n Automation & AI Workflows**
 
-Here are some ideas to get you started:
+I build websites and online stores, and automate the repetitive work around them with n8n and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Stack
+
+HTML5, CSS3, JavaScript, Bootstrap, PHP, MySQL, WordPress, WooCommerce, Shopify, n8n, REST APIs, Git
+
+### Projects
+
+**Cloud POS and inventory system**: multi-branch point of sale with stock control and e-invoicing support (PHP, MySQL).
+
+**Service center ERP**: work orders, customer accounts, spare parts and financial reports.
+
+**Clinic management system**: appointments, patient records and prescriptions.
+
+**n8n automation**: lead capture to Google Sheets CRM with follow-up, content generation with approval steps, and messaging bots.
+
+Source code for these projects is private. I am happy to walk through them in an interview.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/abanob-farag/)
